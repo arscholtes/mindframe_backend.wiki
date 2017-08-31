@@ -1,9 +1,9 @@
 Welcome to the mindframe_backend wiki!
 
 ## entries
-GET    /entries(.:format)     entries#index . 
+GET    /entries(.:format)      . 
 
-POST   /entries(.:format)     entries#create . 
+POST   /entries(.:format)      . 
 
 PAYLOAD for POST:  
 *  title      :string
@@ -16,28 +16,28 @@ PAYLOAD for POST:
 
 ## entry (singular) . 
 
-GET    /entries/:id(.:format) entries#show . 
+GET    /entries/:id(.:format) . 
 
-PATCH  /entries/:id(.:format) entries#update . 
+PATCH  /entries/:id(.:format) . 
 
-PUT    /entries/:id(.:format) entries#update . 
+PUT    /entries/:id(.:format) . 
 
-DELETE /entries/:id(.:format) entries#destroy . 
+DELETE /entries/:id(.:format) . 
 
 
 ## users . 
 
-GET    /users(.:format)       users#index . 
+GET    /users(.:format)       . 
 
-POST   /users(.:format)       users#create . 
+POST   /users(.:format)       . 
 
 
 ## user . 
 
-GET    /users/:id(.:format)   users#show . 
+GET    /users/:id(.:format)    . 
 
-PATCH  /users/:id(.:format)   users#update . 
+PATCH  /users/:id(.:format)    . 
 
-PUT    /users/:id(.:format)   users#update . 
+PUT    /users/:id(.:format)    . 
 
-DELETE /users/:id(.:format)   users#destroy . 
+DELETE /users/:id(.:format)    . 
