@@ -1,9 +1,9 @@
 Welcome to the mindframe_backend wiki!
 
 ## entries
-GET    /entries(.:format)      . 
+GET    /entries      . 
 
-POST   /entries(.:format)      . 
+POST   /entries      . 
 
 PAYLOAD for POST:  
 *  title      :string
@@ -16,28 +16,36 @@ PAYLOAD for POST:
 
 ## entry (singular) . 
 
-GET    /entries/:id(.:format) . 
+GET    /entries/:id . 
 
-PATCH  /entries/:id(.:format) . 
+PATCH  /entries/:id . 
 
-PUT    /entries/:id(.:format) . 
+PUT    /entries/:id . 
 
-DELETE /entries/:id(.:format) . 
+DELETE /entries/:id . 
 
 
 ## users . 
 
-GET    /users(.:format)       . 
+GET    /users       . 
 
-POST   /users(.:format)       . 
+POST   /users       . 
+
+Payload for POST:
+*  username               :string
+*  email                  :string
+*  password               :string
+*  password_confirmation  :string
+*  phone                  :string
+
 
 
 ## user . 
 
-GET    /users/:id(.:format)    . 
+GET    /users/:id    . 
 
-PATCH  /users/:id(.:format)    . 
+PATCH  /users/:id    . 
 
-PUT    /users/:id(.:format)    . 
+PUT    /users/:id    . 
 
-DELETE /users/:id(.:format)    . 
+DELETE /users/:id    . 
