@@ -2,7 +2,9 @@ Welcome to the mindframe_backend wiki!
 
 entries
 GET    /entries(.:format)     entries#index . 
+
 POST   /entries(.:format)     entries#create . 
+
 PAYLOAD for POST:  
 #  title      :string
 #  body       :text
