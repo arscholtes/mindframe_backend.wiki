@@ -32,10 +32,10 @@ GET    /users       .
 POST   /users       . 
 
 Payload for POST:
-*  username               :string
+*  username               :string . (required)
 *  email                  :string
-*  password               :string
-*  password_confirmation  :string
+*  password               :string . (required)
+*  password_confirmation  :string . (required)
 *  phone                  :string
 
 
