@@ -1,0 +1,1 @@
+The good_day column in our schema is ment to be a rating from a scale of 1-5 or 1-10 based on however you want it to be done on the front end.  If I remember correctly we discussed having it similar to a star rating on google. It will need to be passed in as an integer and will also be returned as an integer.
