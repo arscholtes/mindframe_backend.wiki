@@ -1,6 +1,6 @@
 Welcome to the mindframe_backend wiki!
 
-#entries
+## entries
 GET    /entries(.:format)     entries#index . 
 
 POST   /entries(.:format)     entries#create . 
