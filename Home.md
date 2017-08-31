@@ -26,6 +26,7 @@ DELETE /entries/:id(.:format) entries#destroy .
 
 
 users . 
+
 GET    /users(.:format)       users#index . 
 
 POST   /users(.:format)       users#create . 
