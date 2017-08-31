@@ -14,7 +14,7 @@ PAYLOAD for POST:
 
 
 
-#entry (singular) . 
+## entry (singular) . 
 
 GET    /entries/:id(.:format) entries#show . 
 
@@ -25,14 +25,14 @@ PUT    /entries/:id(.:format) entries#update .
 DELETE /entries/:id(.:format) entries#destroy . 
 
 
-#users . 
+## users . 
 
 GET    /users(.:format)       users#index . 
 
 POST   /users(.:format)       users#create . 
 
 
-#user . 
+## user . 
 
 GET    /users/:id(.:format)   users#show . 
 
